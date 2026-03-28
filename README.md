@@ -4,6 +4,12 @@ Full-stack social platform designed to support modern frontend applications, wit
 
 ---
 
+## Preview
+
+![Connectly Preview](./screenshot.png)
+
+---
+
 ## Overview
 
 This project represents an early-stage MVP focused on functionality, real-world architecture, and frontend integration.

@@ -1,0 +1,187 @@
+{
+    "navbar":{
+        "Plataforma":"Platforms",
+        "Modelo":"Models",
+        "Etiqueta":"Tags",
+        "Buscar":"Search",
+        "Confirm":"Age verification",
+        "Age":"You must be 18 years old or older to access this site.",
+        "Than":"I am 18 or older",
+        "Less":"I am under 18"
+    },
+    "Platform":{
+        "Plataforma":"Platform:",
+        "Filter":"Filter by:",
+        "All":"All",
+        "Post":"Posts",
+        "Account":"Accounts",
+        "Apply": "Apply Filter",
+        "Random": "Random",
+        "Last": "Last"
+    },
+    "Tag":{
+        "Tag":"Tag:",
+        "Filter":"Filter by:",
+        "All":"All",
+        "Post":"Posts",
+        "Account":"Accounts",
+        "Apply": "Apply Filter",
+        "Random": "Random",
+        "Last": "Last"
+    },
+    "NavTag":{
+        "Post":"Posts",
+        "All":"All"
+    },
+    "Footer":{
+        "Info": "Information",
+        "TyC": "Terms and Conditions",
+        "Policy": "Privacy Policy",
+        "Content": "Content",
+        "Promote":"Promote an account",
+        "Include": "Include Accounts",
+        "Delete": "I Want to Delete an Account",
+        "Support": "Support",
+        "Contact": "Contact Support",
+        "FQ&A": "Frequently Asked Questions"
+    },
+    "Report": {
+        "Report": "Report",
+        "dContent": "Report Content",
+        "Reason": "Reasons: ",
+        "Spam": "Spam",
+        "Harassment": "Harassment",
+        "Offensive": "Offensive Content",
+        "Inapropiated": "Inappropriate Content",
+        "Copy": "Rights Violation",
+        "Another": "Other Reasons",
+        "Email": "Email: ",
+        "Details": "Details: ",
+        "Send": "Send"
+    },
+    "Dashboard":{
+        "Description":"Description"
+    },
+    "Toggle": {
+        "more": "See more",
+        "less": "See less"
+    },
+    "Search":{
+        "Result":" Results",
+        "More":"More results",
+        "Tag":"Tags:",
+        "Account":"Accounts:",
+        "Post":"Posts:",
+        "Without": "Without results"
+    },
+    "TyC":{
+"Fpart":"<p style=\"color: aliceblue;\"><br> TERMS AND CONDITIONS <br><br> November 2, 2023 <br><br> Welcome to Connectly <br> These Terms of Service apply to all users accessing the platform and its content. By using this site, you agree to these terms and conditions. <br><br> Please read carefully. <br></p>",
+
+
+"Spart": "<p style=\"color: aliceblue;\">Connectly is a search and discovery platform that facilitates access to publicly available content from creators across different platforms. The platform acts only as an intermediary and does not own third-party content. <br><br>Connectly is not responsible for external content or third-party links accessed through the platform. All content belongs to its respective creators.</p>",
+
+"Tpart": "<p style=\"color: aliceblue;\">Accounts and content may be included based on availability and public accessibility. Users may request removal or modification of their content by contacting support. <br><br>Connectly reserves the right to modify these terms at any time without prior notice.</p>",
+
+"Fopart":"<p style=\"color: aliceblue;\">Connectly does not guarantee uninterrupted service or error-free operation. Users access the platform at their own risk. <br><br>The platform is not responsible for any interaction between users and third-party services or content creators.</p>",
+
+"Qpart":"<ul style=\"color: aliceblue;\"> <li>Do not use the platform for illegal or harmful activities.</li> <li>Do not attempt to access or modify system infrastructure without authorization.</li> <li>Respect the rights of content creators and other users.</li> <li>Do not collect data from the platform in a way that harms system performance.</li></ul>",
+
+"Sxpart":"<p style=\"color: aliceblue;\">By using Connectly, you acknowledge and accept these terms and conditions and agree to comply with applicable laws and platform policies.</p>"
+
+},
+    "Privacy":{
+"Privacy":"<h2>Privacy Policy</h2><br><p>This describes the privacy policy for Connectly (referred to as Connectly, we, our platform, or the site). The terms “client”, “you”, and “your” refer to any user accessing the platform.<br><br>About collected data<br><br>Connectly only collects minimal data necessary for platform functionality. This may include IP address and access timestamps for basic analytics and performance improvements.<br><br>We do not collect sensitive personal data or actively track user behavior beyond essential usage metrics.<br><br>About content<br><br>All content displayed on Connectly is publicly available information. The platform acts as an intermediary and does not own third-party content.<br><br>Cookies<br><br>Connectly uses cookies to improve performance and user experience. You can manage or disable cookies through your browser settings.<br><br>Third-party services<br><br>Connectly may rely on external services for hosting, performance, or functionality. These services may have their own privacy policies.<br><br>User rights<br><br>You may request modification or removal of your content at any time by contacting support. Connectly respects user rights regarding their data and content.</p>"
+},
+
+    "Prom": {
+        "Prom": "Promote an account",
+        "Basic": "Basic Package",
+        "Bprice": "$29 USD in Cryptocurrencies",
+        "Btime": "2 days of promotion on the page",
+        "Buy": "Buy",
+        "Standar": "Standard Package",
+        "Sprice": "$49 USD in Cryptocurrencies",
+        "Stime": "4 days of promotion on the page",
+        "Premium": "Premium Package",
+        "Pprice": "$89 USD in Cryptocurrencies",
+        "Ptime": "10 days of promotion on the page",
+        "Plan": "Request Plan",
+        "Ptext": "Contact us if you want a plan that fits your needs. <br> <br>",
+        "Contac": "Contact",
+        "Sprom": "Request Promotion",
+        "Yname": "Your name",
+        "Username": "User name @name",
+        "Yemail": "Your email address",
+        "Desc": "Discount Code (Optional)",
+        "Date": "Start date: ",
+        "PBasic": "Basic Package - $29",
+        "PStandar": "Standard Package - $49",
+        "PPremium": "Premium Package - $89",
+        "ToBuy": "Proceed to Pay at Nowpayments",
+        "Nowpayments": "Nowpayments transaction ID",
+        "Send": "Send Request",
+        "Cancel": "Cancel",
+        "Personalizate": "Contact for Customized Plan",
+        "Describe": "Describe your needs",
+        "QA": "<div class=\"faq\"><h3>Can I promote an account that isn't mine?</h3><p>Yes, when purchasing a package you can indicate your username or that of the person you wish to promote, without the \"@\" symbol. Notification of the promotion will be sent after processing to the provided email address and to the official platform account of the promoted person.</p></div><div class=\"faq\"><h3>How can I buy a promotion?</h3><p>Choose the promotion package you prefer and click on \"Buy\". Complete the form and follow the instructions to make your payment in some cryptocurrency through the Nowpayments platform, remember to copy the transaction ID code made in Nowpayments and paste it into the form on this page.</p>    </div><div class=\"faq\"><h3>What do I need to confirm my payment?</h3><p>You must fill out the form on this page and when clicking on the \"Proceed to pay in Nowpayments\" button, you will be redirected to a form where you will make the payment for the promotion in any cryptocurrency. You should click on the dropdown menu “more details” and copy the number of the option “Payment ID:”, then paste the ID number into the form on this page and finish filling out the form.</p></div><div class=\"faq\">        <h3>How will I know if my promotion is active?</h3>        <p>You will receive a confirmation email once your promotion is active. This can take up to 48 hours after the form is sent.</p>    </div>    <div class=\"faq\">        <h3>What happens if there is a problem with my payment?</h3>        <p>If you experience any problem or if your payment is not processed correctly, contact us immediately with the transaction details through the \"Contact Support\" form so that we can help you resolve it.</p></div>"    
+        ,
+        "without": "Without Promotions"
+    
+    },
+    "AInclude": {
+        "Include": "Add New Account",
+        "Username": "Username:",
+        "Platform": "Platform Name:",
+        "PLink": "Profile Link:",
+        "IAccount": "Add Account",
+        "QA": "<div class=\"faq\"><h3>How can I add a new account?</h3><p>To add a new account, fill out the \"Add New Account\" form, complete the required fields, and click the \"Add Account\" button. Your request to add an account will be processed within 48 hours after submitting the form.</p></div>    <div class=\"faq\"><h3>What information do I need to add an account?</h3><p>You will need the username and the link of the platform where the account is located, as well as to select the platform the account is from.</p></div><div class=\"faq\"><h3>Can I add an account that doesn't belong to me?</h3><p>Yes, you can add any account as long as you have the necessary details.</p></div><div class=\"faq\"><h3>How do I know that the account has been added correctly?</h3><p>Once the account is successfully added, the account owner will receive a confirmation on the original platform of the account.</p></div><div class=\"faq\"><h3>Are there any restrictions on the type of accounts I can add?</h3><p>Yes, only accounts of adults who sell content on any platform and who comply with our usage policies can be added. Accounts that promote illegal or inappropriate content are not allowed.</p></div><div class=\"faq\"><h3>Can I edit or delete an account after adding it?</h3><p>Yes, you can edit or delete the account information at any time. However, significant changes may require additional verifications for security reasons. To delete an account, you can go to the \"I Want to Delete an Account\" section and start the request. To modify an account, you can start the request in the \"Contact Support\" section.</p></div><div class=\"faq\"><h3>Is there any cost associated with adding an account?</h3><p>Normally, adding an account is a free process. If there is any cost associated with specific services or promotions, you will be clearly notified during the process.</p></div><div class=\"faq\"><h3>Who can view the information of the accounts I add?</h3><p>Your data privacy and security are our priority. Only authorized personnel can access the account information for management and support purposes.</p></div>"
+    },
+    "Remove": {
+        "Remove": "Request Account Deletion",
+        "Username": "Username of the account to be deleted",
+        "Email": "Your email address",
+        "Describe": "Describe the reasons why you want to delete the account",
+        "Delete": "Request Deletion",
+        "QA": " <div class=\"faq\"><h3>What information do I need to provide to delete my account?</h3><p>You will need to provide your email address and username associated with the account you want to delete.</p></div><div class=\"faq\"><h3>How long does the account deletion process take?</h3><p>The deletion process can take around 48 hours or more after we receive your request.</p></div><div class=\"faq\"><h3>Can my account be added again once it is deleted?</h3><p>Yes, an account can be added again only at the request of the account owner on the original platform and if it complies with the website's policies.</p></div><div class=\"faq\"><h3>Will deleting my account also remove all content?</h3><p>Yes, deleting your account will result in the permanent removal of all associated content on the page.</p></div><div class=\"faq\"><h3>Can I delete my account if I have active promotions?</h3><p>Yes, an account can be deleted even with active promotions. If the deleted account has an active promotion, we will contact the email associated with a promotion for a partial refund of the amount paid.</p></div><div class=\"faq\"><h3>Who can request the deletion of an account?</h3><p>Anyone can request the deletion of an account, but the reasons stated in the request will be analyzed and informed, and the original account owner will be contacted. A decision will be made in accordance with the site's policies and the current regulations stated in the request.</p></div><div class=\"faq\"><h3>Will I receive a confirmation of the account deletion request?</h3><p>Yes, you will receive an email confirmation once an account has been deleted or regarding any decision related to the deletion request.</p></div><div class=\"faq\"><h3>Can I cancel my account deletion request?</h3><p>Yes, you can contact us through the \"Contact Support\" section within 40 hours of submitting the request.</p></div>" 
+    },
+    "Support": {
+        "Support": "Support",
+        "Any": "Do you have questions or need help? Please complete the following form and we will respond as soon as possible.",
+        "Name": "Your Name",
+        "Email": "Email Address",
+        "Message": "Write your message",
+        "Send": "Send Message",
+        "QA": "        <div class=\"faq\">            <h3>How do I update my profile information?</h3>            <p>To update your profile information, enter in the form on this page the data of the information you want to update and the username, and once the information is reviewed, it will be updated.</p>        </div>                        <div class=\"faq\">            <h3>What should I do if I find an error in the application?</h3>            <p>If you find an error, please send us a message through our support form detailing the problem, and we will take care of solving it as soon as possible.</p>        </div>"    
+    },
+    "FQA": {
+        "General": "General Questions",
+        "Policy": "Privacy Policy Questions",
+        "Accounts": "Questions about Accounts",
+        "Others": "Other Frequently Asked Questions",
+        "GQA": "<div class=\"faq\"><h3>What is Connectly?</h3><p>Connectly is an online content search and discovery platform that allows you to find and explore social media accounts and content from creators.</p></div><div class=\"faq\"><h3>How does Connectly work?</h3><p>Connectly collects and displays publicly available information from social media platforms. You can search and discover accounts to explore their content.</p></div><div class=\"faq\"><h3>Who can use Connectly?</h3><p>Connectly is available to users aged 18 and above, allowing them to browse and discover content without restrictions.</p></div><div class=\"faq\"><h3>Is Connectly free?</h3><p>Yes, access to Connectly is free. Some optional features may be available for promotion purposes.</p></div><div class=\"faq\"><h3>What type of content can be found on Connectly?</h3><p>You can discover publicly available content from creators across different platforms.</p></div><div class=\"faq\"><h3>How can I contact the Connectly team?</h3><p>You can contact support through the available contact channels on the platform.</p></div>",
+
+"PQA": "<div class=\"faq\"><h3>How does Connectly protect my privacy?</h3><p>Connectly respects user privacy and only collects essential data required for platform functionality. No sensitive personal data is actively collected.</p></div><div class=\"faq\"><h3>What personal data does Connectly collect?</h3><p>We may collect minimal data such as IP address and usage timestamps for analytics and system improvement.</p></div><div class=\"faq\"><h3>Does Connectly use cookies?</h3><p>Yes, cookies are used to improve user experience and optimize performance. You can manage cookies in your browser settings.</p></div><div class=\"faq\"><h3>How can I manage cookies?</h3><p>You can modify your browser settings at any time to accept or reject cookies used by Connectly.</p></div>",
+
+"AQA": "<div class=\"faq\"><h3>How can I promote an account on Connectly?</h3><p>You can request promotion through the platform by selecting the appropriate option and following the provided steps.</p></div><div class=\"faq\"><h3>What payment methods are available?</h3><p>Payment methods may vary depending on availability and platform configuration.</p></div><div class=\"faq\"><h3>How long does a promotion last?</h3><p>The duration of a promotion depends on the selected plan at the time of request.</p></div><div class=\"faq\"><h3>How does promotion work?</h3><p>Promoted accounts may gain higher visibility within the platform depending on placement and availability.</p></div>",
+
+"OQA": "<div class=\"faq\"><h3>What rights do I have over my content?</h3><p>You can request to add, modify, or remove your content at any time by contacting support.</p></div><div class=\"faq\"><h3>I am experiencing technical issues, what should I do?</h3><p>If you encounter any issues, please contact support and provide details so the team can assist you.</p></div>"
+},
+    "Message":{
+        "success":"Form successfully submitted.",
+        "error":"Error submitting the form, please try again."
+    },
+    "SearchPlace":"Search...",
+    "Form": {
+        "name": "Your Name",
+        "Username": "Username to Promote",
+        "Email": "Your Email Address",
+        "Discount": "Discount Code (Optional)",
+        "Id": "Nowpayments Transaction ID",
+        "Describe": "Describe your needs",
+        "Uname": "Username",
+        "PLink": "Profile Link",
+        "DUsername": "Username of the account to be deleted",
+        "DDescribe": "Describe the reasons why you want to delete the account",
+        "Message": "Write your message"
+    }
+}

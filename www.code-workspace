@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../Users/Gold Roger/Downloads/Curso+JS+Moderno/Curso JS Moderno"
+		},
+		{
+			"path": "../../../Users/Gold Roger/Downloads/Curso+JS+Moderno+-+FIN/Curso JS Moderno - FIN"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "www"
+	}
+}
